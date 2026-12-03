@@ -1,5 +1,15 @@
 [
   {
+    "category": "websites",
+    "slug": "chain-love",
+    "title": "Chain.Love",
+    "url": "https://www.chain.love/",
+    "description": "An open-source directory for discovering and comparing Web3 infrastructure providers, including RPC APIs, indexers, and explorers.",
+    "level": "Intermediate",
+    "note": "Compare network support, access requirements, and pricing, then check the selected provider's official documentation before integrating.",
+    "reviewLabel": "Open-source database"
+  },
+  {
     "category": "courses",
     "slug": "alchemy-university",
     "title": "Alchemy University",
